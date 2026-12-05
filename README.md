@@ -1,3 +1,3 @@
-# FF — demo
+# PipiFix — demo
 
-Demo de la landing de FF (botellas Ónix y Aura). Sitio estático de prueba.
+Demo de la landing de PipiFix, absorbente de pis para perros y gatos. Sitio estático de prueba.
